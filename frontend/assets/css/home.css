@@ -1,0 +1,244 @@
+/* ==========================================================================
+   Home / Landing page styles
+   ========================================================================== */
+
+.hero {
+  background: linear-gradient(180deg, var(--color-mint-bg) 0%, #FFFFFF 78%);
+  padding: var(--space-xl) 0 var(--space-lg);
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: var(--space-lg);
+  align-items: center;
+}
+
+.hero-copy h1 {
+  font-size: clamp(2.4rem, 4.2vw, 3.6rem);
+  margin: var(--space-sm) 0 var(--space-md);
+}
+
+.hero-accent {
+  color: var(--color-primary);
+}
+
+.hero-sub {
+  font-size: 1.1rem;
+  color: var(--color-ink-soft);
+  max-width: 480px;
+  margin-bottom: var(--space-md);
+}
+
+.hero-actions {
+  display: flex;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-lg);
+}
+
+.hero-stats {
+  display: flex;
+  gap: var(--space-lg);
+}
+
+.hero-stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-stat-num {
+  font-family: var(--font-display);
+  font-size: 1.9rem;
+  font-weight: 600;
+  color: var(--color-primary-dark);
+}
+
+.hero-stat-label {
+  font-size: 0.84rem;
+  color: var(--color-ink-soft);
+}
+
+.hero-visual {
+  display: flex;
+  justify-content: center;
+}
+
+.pulse-card-svg {
+  width: 100%;
+  max-width: 420px;
+  filter: drop-shadow(0 20px 40px rgba(15, 107, 79, 0.18));
+}
+
+.hero-pulse-line {
+  stroke-dasharray: 700;
+  stroke-dashoffset: 700;
+  animation: draw-pulse 1.8s ease-out 0.3s forwards;
+}
+
+@keyframes draw-pulse {
+  to { stroke-dashoffset: 0; }
+}
+
+/* ---- How it works ---- */
+.how-it-works {
+  padding: var(--space-2xl) 0 var(--space-xl);
+}
+
+.eyebrow.center,
+.section-title.center {
+  text-align: center;
+}
+
+.section-title {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  margin: var(--space-xs) 0 var(--space-lg);
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+}
+
+.step-card {
+  background: var(--color-white);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.step-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.step-num {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--color-primary-light);
+  margin-bottom: var(--space-sm);
+}
+
+.step-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.6rem;
+}
+
+.step-card p {
+  color: var(--color-ink-soft);
+  font-size: 0.95rem;
+}
+
+/* ---- Trust section ---- */
+.trust-section {
+  background: var(--color-mint-bg);
+  padding: var(--space-xl) 0;
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: var(--space-lg);
+  align-items: start;
+}
+
+.trust-list {
+  margin-top: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.trust-list li {
+  font-size: 0.96rem;
+  color: var(--color-ink-soft);
+  padding-left: 1.4rem;
+  position: relative;
+}
+
+.trust-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.5em;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-primary);
+}
+
+.trust-list strong {
+  color: var(--color-primary-dark);
+}
+
+.trust-disclaimer {
+  padding: var(--space-md);
+}
+
+.trust-disclaimer svg {
+  margin-bottom: var(--space-sm);
+}
+
+.trust-disclaimer h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+}
+
+.trust-disclaimer p {
+  font-size: 0.92rem;
+  color: var(--color-ink-soft);
+}
+
+/* ---- CTA ---- */
+.cta-section {
+  padding: var(--space-xl) 0;
+}
+
+.cta-box {
+  background: var(--color-primary);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  text-align: center;
+  color: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.cta-box h2 {
+  color: var(--color-white);
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
+}
+
+.cta-box p {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.cta-box .btn-primary {
+  background: var(--color-white);
+  color: var(--color-primary-dark);
+}
+
+.cta-box .btn-primary:hover {
+  background: var(--color-mint-bg);
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 900px) {
+  .hero-grid,
+  .trust-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-visual {
+    order: -1;
+  }
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+}

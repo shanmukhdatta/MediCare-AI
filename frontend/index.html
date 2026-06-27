@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediCare AI — Know What Your Symptoms Are Telling You</title>
+  <meta name="description" content="An AI-assisted symptom checker that suggests likely conditions, medications, diet, precautions, and recovery routines.">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body>
+
+  <nav class="site-nav">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="19" stroke="#0F6B4F" stroke-width="2"/>
+          <path d="M8 21h5l2.5-6 4 11 3-8h9.5" stroke="#0F6B4F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+        MediCare AI
+      </a>
+      <div class="nav-links">
+        <a href="index.html#how-it-works">How it works</a>
+        <a href="index.html#trust">Why trust it</a>
+        <a href="checker.html">Symptom Checker</a>
+      </div>
+      <a href="checker.html" class="btn btn-primary">Check Symptoms</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">AI-Assisted Symptom Analysis</p>
+        <h1>Know what your<br>symptoms are<br><span class="hero-accent">trying to tell you.</span></h1>
+        <p class="hero-sub">
+          Select what you're feeling. Our model compares it against patterns from
+          41 common conditions and gives you a clear next step — likely cause,
+          medication guidance, diet, precautions, and a recovery routine.
+        </p>
+        <div class="hero-actions">
+          <a href="checker.html" class="btn btn-primary btn-lg">Start Symptom Check →</a>
+          <a href="#how-it-works" class="btn btn-ghost btn-lg">See how it works</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-num">41</span>
+            <span class="hero-stat-label">Conditions covered</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">131</span>
+            <span class="hero-stat-label">Symptoms tracked</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">&lt;5s</span>
+            <span class="hero-stat-label">To get a result</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 420 460" class="pulse-card-svg">
+          <rect x="10" y="10" width="400" height="440" rx="28" fill="#FFFFFF" stroke="#D6E8DD" stroke-width="2"/>
+          <text x="38" y="60" font-family="Inter" font-size="13" fill="#4A5C56" font-weight="600">TODAY'S CHECK</text>
+          <circle cx="372" cy="54" r="6" fill="#2E9470"/>
+
+          <!-- pulse line -->
+          <polyline points="36,170 80,170 100,120 124,210 148,90 172,170 220,170 240,150 264,170 384,170"
+            fill="none" stroke="#0F6B4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="hero-pulse-line"/>
+
+          <!-- symptom chips -->
+          <g font-family="Inter" font-size="13" font-weight="600">
+            <rect x="36" y="210" width="118" height="36" rx="18" fill="#EAF6EF"/>
+            <text x="56" y="233" fill="#0A4D38">Headache</text>
+
+            <rect x="166" y="210" width="92" height="36" rx="18" fill="#EAF6EF"/>
+            <text x="186" y="233" fill="#0A4D38">Fatigue</text>
+
+            <rect x="36" y="256" width="140" height="36" rx="18" fill="#0F6B4F"/>
+            <text x="56" y="279" fill="#FFFFFF">High fever</text>
+          </g>
+
+          <line x1="36" y1="320" x2="384" y2="320" stroke="#D6E8DD" stroke-width="1.5"/>
+
+          <text x="36" y="354" font-family="Fraunces" font-size="19" font-weight="600" fill="#0A4D38">Likely: Typhoid</text>
+          <text x="36" y="378" font-family="Inter" font-size="13" fill="#4A5C56">Confidence 82% · Risk: Moderate</text>
+
+          <rect x="36" y="398" width="348" height="40" rx="10" fill="#FCF1E2"/>
+          <text x="52" y="423" font-family="Inter" font-size="12.5" fill="#7A4E14" font-weight="500">3 precautions · 5 medications suggested</text>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <!-- VITALS DIVIDER -->
+  <div class="container">
+    <svg class="vitals-divider" viewBox="0 0 1180 40" preserveAspectRatio="none">
+      <path d="M0,20 L260,20 L290,4 L320,36 L350,20 L920,20 L950,4 L980,36 L1010,20 L1180,20"
+        fill="none" stroke="currentColor" stroke-width="2"/>
+    </svg>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <p class="eyebrow center">The process</p>
+      <h2 class="section-title center">Three steps. No paperwork.</h2>
+
+      <div class="steps-grid">
+        <article class="step-card">
+          <span class="step-num">01</span>
+          <h3>Tell us what you feel</h3>
+          <p>Search and select your symptoms from a guided list — itching, fever, fatigue, and over a hundred more, grouped the way a clinician would ask about them.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">02</span>
+          <h3>The model finds the pattern</h3>
+          <p>An ensemble of machine learning models — trained on verified symptom-condition mappings — compares your combination against known patterns for 41 conditions.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">03</span>
+          <h3>Get a full care snapshot</h3>
+          <p>Not just a name — medications typically used, dietary guidance, precautions to take now, and a short recovery routine, all in one report.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST / WHAT YOU GET -->
+  <section class="trust-section" id="trust">
+    <div class="container trust-grid">
+      <div class="trust-copy">
+        <p class="eyebrow">Why this is different</p>
+        <h2 class="section-title">Built on structured medical reference data, not guesses.</h2>
+        <p class="text-soft">
+          Every prediction is cross-referenced against a structured knowledge base —
+          condition descriptions, standard medications, dietary recommendations, precautions,
+          and recovery workouts — so the result is a usable plan, not just a label.
+        </p>
+        <ul class="trust-list">
+          <li><strong>Ensemble modeling</strong> — combines multiple algorithms (Random Forest, SVM, KNN, Naive Bayes, Logistic Regression) so no single model's blind spot decides your result.</li>
+          <li><strong>Severity-aware scoring</strong> — each symptom carries a clinical severity weight, rolled into an overall risk level.</li>
+          <li><strong>Always-visible confidence</strong> — every result shows how sure the model is, plus the next two most likely alternatives.</li>
+        </ul>
+      </div>
+
+      <div class="trust-disclaimer card">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+          <path d="M12 9v4M12 17h.01M10.29 3.86l-8.6 14.9A1.5 1.5 0 0 0 3 21h18a1.5 1.5 0 0 0 1.31-2.24l-8.6-14.9a1.5 1.5 0 0 0-2.62 0Z" stroke="#0F6B4F" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+        <h3>This is an educational tool</h3>
+        <p>MediCare AI is a college minor project built to demonstrate applied machine learning in healthcare. It is <strong>not a substitute for professional medical diagnosis</strong>. Always consult a licensed physician for actual symptoms, especially anything severe or persistent.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container cta-box">
+      <h2>Ready to check your symptoms?</h2>
+      <p>Takes under a minute. No sign-up, no data stored.</p>
+      <a href="checker.html" class="btn btn-primary btn-lg">Start Symptom Check →</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">MediCare AI</div>
+          <p class="footer-disclaimer">
+            An academic demonstration of an AI-assisted medicine recommendation system,
+            built using ensemble machine learning on structured symptom-condition data.
+            Not a medical device. Not for clinical use.
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 MediCare AI — Minor Project</span>
+        <span>Built with FastAPI + scikit-learn</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Results — MediCare AI</title>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/results.css">
+</head>
+<body>
+
+  <nav class="site-nav">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="19" stroke="#0F6B4F" stroke-width="2"/>
+          <path d="M8 21h5l2.5-6 4 11 3-8h9.5" stroke="#0F6B4F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+        MediCare AI
+      </a>
+      <div class="nav-links">
+        <a href="index.html#how-it-works">How it works</a>
+        <a href="index.html#trust">Why trust it</a>
+        <a href="checker.html">Symptom Checker</a>
+      </div>
+      <a href="checker.html" class="btn btn-ghost">← New Check</a>
+    </div>
+  </nav>
+
+  <main class="results-page">
+    <div class="container" id="resultsContainer">
+      <!-- Populated by results.js. Shows a fallback message if no result is found. -->
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">MediCare AI</div>
+          <p class="footer-disclaimer">
+            An academic demonstration of an AI-assisted medicine recommendation system.
+            Not a medical device. Not for clinical use.
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 MediCare AI — Minor Project</span>
+        <span>Built with FastAPI + scikit-learn</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/results.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Symptom Checker — MediCare AI</title>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/checker.css">
+</head>
+<body>
+
+  <nav class="site-nav">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="19" stroke="#0F6B4F" stroke-width="2"/>
+          <path d="M8 21h5l2.5-6 4 11 3-8h9.5" stroke="#0F6B4F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+        MediCare AI
+      </a>
+      <div class="nav-links">
+        <a href="index.html#how-it-works">How it works</a>
+        <a href="index.html#trust">Why trust it</a>
+        <a href="checker.html">Symptom Checker</a>
+      </div>
+      <a href="index.html" class="btn btn-ghost">← Home</a>
+    </div>
+  </nav>
+
+  <main class="checker-page">
+    <div class="container">
+
+      <div class="checker-header">
+        <p class="eyebrow">Step 1 of 1 · Symptom Selection</p>
+        <h1>What are you feeling today?</h1>
+        <p class="text-soft">Search and add every symptom that applies. The more you add, the sharper the result — but even one or two is enough to get started.</p>
+      </div>
+
+      <div class="disclaimer-banner">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+          <path d="M12 9v4M12 17h.01M10.29 3.86l-8.6 14.9A1.5 1.5 0 0 0 3 21h18a1.5 1.5 0 0 0 1.31-2.24l-8.6-14.9a1.5 1.5 0 0 0-2.62 0Z" stroke="#7A4E14" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+        <span>This tool gives an educational estimate only. For severe, sudden, or worsening symptoms, seek medical care directly rather than waiting on this result.</span>
+      </div>
+
+      <div class="checker-layout">
+
+        <!-- LEFT: search + suggestions -->
+        <div class="checker-input-col">
+          <div class="search-box card">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <circle cx="11" cy="11" r="7" stroke="#4A5C56" stroke-width="2"/>
+              <path d="M21 21l-4.3-4.3" stroke="#4A5C56" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <input type="text" id="symptomSearch" placeholder="Type a symptom — e.g. headache, fatigue, joint pain..." autocomplete="off">
+          </div>
+
+          <div id="suggestionList" class="suggestion-list" role="listbox" aria-label="Symptom suggestions"></div>
+
+          <div class="quick-add-block">
+            <p class="quick-add-label">Commonly reported</p>
+            <div class="quick-add-chips" id="quickAddChips"></div>
+          </div>
+        </div>
+
+        <!-- RIGHT: selected symptoms + submit -->
+        <aside class="checker-summary-col">
+          <div class="card summary-card">
+            <h3>Selected symptoms <span id="selectedCount">(0)</span></h3>
+            <div id="selectedChips" class="selected-chips">
+              <p class="empty-state" id="emptyState">No symptoms added yet. Start typing on the left.</p>
+            </div>
+
+            <button class="btn btn-primary btn-lg btn-full" id="analyzeBtn" disabled>
+              Analyze Symptoms →
+            </button>
+            <p class="summary-hint">We'll match this against 41 known conditions.</p>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">MediCare AI</div>
+          <p class="footer-disclaimer">
+            An academic demonstration of an AI-assisted medicine recommendation system.
+            Not a medical device. Not for clinical use.
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 MediCare AI — Minor Project</span>
+        <span>Built with FastAPI + scikit-learn</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/symptom_data.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/checker.js"></script>
+</body>
+</html>
