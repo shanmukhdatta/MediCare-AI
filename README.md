@@ -21,13 +21,16 @@ medicine-recommendation-system/
 │   │   └── main.py            FastAPI app + routes
 │   ├── train_model.py         standalone script to retrain the model
 │   └── requirements.txt
-└── frontend/
-    ├── index.html             landing / intro page
-    ├── checker.html           symptom selection page
-    ├── results.html           prediction report page
-    └── assets/
-        ├── css/                base design system + per-page styles
-        └── js/                 symptom catalog, config, page logic
+├── frontend/
+│   ├── index.html             landing / intro page
+│   ├── checker.html           symptom selection page
+│   ├── results.html           prediction report page
+│   └── assets/
+│       ├── css/                base design system + per-page styles
+│       └── js/                 symptom catalog, config, page logic
+├── .firebaserc                Firebase project configuration
+├── firebase.json              Firebase Hosting configuration
+└── render.yaml                Render blueprint for backend deployment
 ```
 
 ## Running it
@@ -67,6 +70,28 @@ Then open `http://localhost:5500/index.html` in your browser.
 > The frontend calls the backend at `http://localhost:8000` by default. If
 > you run the backend on a different host/port, update `API_BASE_URL` in
 > `frontend/assets/js/config.js`.
+
+## Online Deployment
+
+The application is deployed live and publicly accessible:
+
+*   **Live Web Application (Firebase Hosting)**: [https://medicare-ai-7cc60.web.app](https://medicare-ai-7cc60.web.app)
+*   **Live Backend API Server (Render)**: [https://medicare-ai-backend-blj4.onrender.com](https://medicare-ai-backend-blj4.onrender.com)
+
+### Deployment Architecture & Configuration:
+
+1.  **Frontend (Firebase Hosting)**:
+    *   Hosted on Google Firebase Hosting.
+    *   Configured via [firebase.json](firebase.json) and [.firebaserc](.firebaserc).
+    *   To deploy changes to the live site, run:
+        ```bash
+        firebase deploy --only hosting
+        ```
+
+2.  **Backend (Render Web Service)**:
+    *   Hosted on Render's Python environment.
+    *   Configured via the [render.yaml](render.yaml) blueprint at the repository root.
+    *   Whenever new changes are pushed to the `main` branch of the GitHub repository `https://github.com/shanmukhdatta/MediCare-AI`, Render automatically builds and deploys the backend server.
 
 ## How it works
 
